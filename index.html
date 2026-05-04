@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Alekhya Boutique - Perfect Saree Finish</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0b1c3d;
+      color: white;
+      text-align: center;
+    }
+
+    /* NAVBAR */
+    header {
+      padding: 20px;
+      background: #06122b;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Playfair Display';
+      font-size: 60px;
+      /* bigger */
+      margin-bottom: 15px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: #d4af37;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* HERO (ENLARGED) */
+    .hero {
+      padding: 80px 20px;
+      /* increased */
+    }
+
+    .hero h3 {
+      font-family: 'Playfair Display';
+      font-size: 60px;
+      /* bigger */
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    .btn {
+      background: #d4af37;
+      color: black;
+      padding: 12px 30px;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 25px;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 60px 20px;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: #142850;
+      margin: 15px;
+      padding: 25px;
+      width: 260px;
+      border-radius: 12px;
+    }
+
+    /* BULK */
+    .bulk {
+      background: #06122b;
+    }
+
+    /* GALLERY */
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 220px;
+      height: 280px;
+      object-fit: cover;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+
+
+    /* LOCATION */
+    .map iframe {
+      width: 90%;
+      height: 300px;
+      border-radius: 10px;
+    }
+
+    /* CONTACT */
+    input,
+    textarea {
+      width: 280px;
+      padding: 10px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #d4af37;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      text-decoration: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #06122b;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <h1>Alekhya Boutique</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#bulk">Bulk Orders</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <h3>Perfect Saree Finish</h3>
+    <p>Professional Alterations & Saree Finishing Services</p>
+    <a href="https://wa.me/918886476950" class="btn">Book Service</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      We specialize in saree finishing and clothing alterations with high-quality stitching,<br>
+      perfect fitting, and reliable service for both individual and bulk orders.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Saree Pico & Fall</h3>
+        <p>Clean finishing with perfect stitching quality.</p>
+      </div>
+
+      <div class="card">
+        <h3>Saree Tassels</h3>
+        <p>Designer tassels to enhance saree look.</p>
+      </div>
+
+      <div class="card">
+        <h3>Dress Alterations</h3>
+        <p>Perfect fitting for all types of outfits.</p>
+      </div>
+
+      <div class="card">
+        <h3>Clothing Alterations</h3>
+        <p>Men & Women resizing and adjustments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BULK -->
+  <section id="bulk" class="section bulk">
+    <h2>Bulk Orders</h2>
+    <p>
+      We accept bulk saree pico & fall orders for boutiques and clothing stores.<br>
+      Fast delivery and consistent quality guaranteed.
+    </p>
+
+    <a href="https://wa.me/918886476950" class="btn">Contact for Bulk Orders</a>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <h2>Our Work</h2>
+
+    <div class="gallery">
+      <img src="img/logo.jpg">
+      <img src="img/a.jpg">
+
+      <img src="img/c.jpg">
+      <img src="img/b.jpg">
+      <img src="img/saree.jpg">
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="section">
+    <h2>Our Location</h2>
+
+    <p>
+      Sai Krishna Residency, Whitefields, Kondapur,<br>
+      Hyderabad, Telangana - 500084
+    </p>
+
+    <div class="map">
+      <iframe
+        src="https://maps.google.com/maps?q=Sai%20Krishna%20Residency%20Whitefields%20Kondapur%20Hyderabad&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <p>📞 8886476950</p>
+
+    <form>
+      <input type="text" placeholder="Your Name"><br>
+      <input type="tel" id="phoneInput" placeholder="Phone Number" inputmode="numeric"
+        oninput="this.value=this.value.replace(/[^0-9]/g,'')"><br>
+      <textarea placeholder="Service Required"></textarea><br>
+
+      <button type="button" onclick="sendToWhatsApp()">Submit</button>
+    </form>
+
+    <br>
+    <a href="https://wa.me/918886476950" class="btn">Chat on WhatsApp</a>
+  </section>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/918886476950" class="whatsapp-float">💬</a>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Alekhya Boutique | All Rights Reserved</p>
+  </footer>
+
+
+
+  <script>
+    function sendToWhatsApp() {
+      let name = document.querySelector("input[placeholder='Your Name']").value.trim();
+      let phone = document.getElementById("phoneInput").value.trim();
+      let msg = document.querySelector("textarea").value.trim();
+
+      if (!name || !phone || !msg) {
+        alert("Please fill in all fields before submitting.");
+        return;
+      }
+
+      if (!/^[0-9]{10}$/.test(phone)) {
+        alert("Please enter a valid 10-digit phone number.");
+        return;
+      }
+
+      let text = "Hello Alekhya Boutique!\n\nName: " + name + "\nPhone: " + phone + "\nService Required: " + msg;
+
+      let url = "https://wa.me/918886476950?text=" + encodeURIComponent(text);
+
+      window.open(url, "_blank");
+    }
+  </script>
+
+</body>
+
+</html>
